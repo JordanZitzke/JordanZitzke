@@ -2,11 +2,11 @@
 
 📚 Engenheiro de Computação e Mestrando em Engenharia de Computação (Bioinformática)
 
-👨‍💼 Atualmente trabalhando no laboratório Combi-Lab (FURG)
+👨‍💼 Atualmente desenvolvendo modelos de IA voltados ao descobrimento de fármacos, no laboratório Combi-Lab (FURG)
 
-👨‍💼 Trabalhei na equipe de robótica da FURG (FBOT|FSEK)
+👨‍💼 Trabalhei como desenvolvedor Python na equipe de robótica da FURG (FBOT|FSEK)
 
-👨‍💼 Fui Estagiário no INFOEDUC (C3|FURG)
+👨‍💼 Fui Estagiário no INFOEDUC, desenvolvento modelos NLP voltados para inclusão da comunidade surda (C3|FURG)
 
 
 🌱 Aprimorando em CNNs
