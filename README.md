@@ -1,6 +1,6 @@
 ## Opa! Eu sou o Jordan Zitzke 🤙
 
-📚 Engenheiro de Computação e Mestrando em Engenharia de Computação.
+📚 Mestre em Engenharia de Computação.
 
 👨‍💼 Atualmente trabalhando com ciência de dados e IA no laboratório Combi-Lab (FURG)
 
@@ -9,7 +9,7 @@
 👨‍💼 Fui Estagiário no INFOEDUC, desenvolvento modelos NLP voltados para inclusão da comunidade surda (C3|FURG)
 
 
-🌱 Aprimorando em CNNs
+🌱 Especialista ML
 
 ✉️ Contato: jordan.zitzke.rs@gmail.com
 
