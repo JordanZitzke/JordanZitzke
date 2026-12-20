@@ -1,14 +1,14 @@
 ## Opa! Eu sou o Jordan Zitzke 🤙
 
 Mestre em Engenharia de Computação (FURG, 2026) com foco em **Deep Learning e Ciência de Dados**.
-Trabalho com redes neurais aplicadas à bioinformática e ao processamento de linguagem natural, do dado bruto à aplicação.
+Trabalho com redes neurais e processamento de linguagem natural.
 
 🌐 **Portfólio:** [jordandata.com.br](https://jordandata.com.br)
 
 ### 🔬 Projetos em destaque
 - 🧬 **[ZP-CNN-Pipeline](https://github.com/JordanZitzke/ZP-CNN-Pipeline)**: modificações na OnionNet (CNN) para predição de afinidade proteína-ligante (dissertação de mestrado)
 - 🤟 **[NLP-PT-BR-LIBRAS](https://github.com/JordanZitzke/NLP-PT-BR-LIBRAS)**: tradução Português → Libras com Transformers (TCC)
-- 📊 **[pontualidade-voos-brasil](https://github.com/JordanZitzke/pontualidade-voos-brasil)**: análise de dados com SQL e PostgreSQL, visualizações em Altair e Matplotlib e app interativo em Streamlit, tudo containerizado com Docker
+- 📊 **[PONTUALIDADE-VOOS](https://github.com/JordanZitzke/pontualidade-voos-brasil)**: análise de dados com SQL e PostgreSQL, visualizações em Altair e Matplotlib e app interativo em Streamlit, tudo containerizado com Docker
 
 
 ### 💼 Experiência
@@ -18,11 +18,8 @@ Trabalho com redes neurais aplicadas à bioinformática e ao processamento de li
 - ~10 anos de suporte técnico autônomo (hardware, redes, sistemas)
 
 ### 📄 Publicações que Explicam o Modelo de Libras
-- Artigos IEEE sobre tradução Português → Libras com NLP: [Enhancing Education for Deaf People: A Systematic Review of NLP Strategies for Automatic Translation From Portuguese to Brazilian Sign Language](https://ieeexplore.ieee.org/document/10892982) · [Improving Translation from Portuguese to Brazilian
-Sign Language with Speech-to-Text Integration
-through Natural Language Processing](Improving Translation from Portuguese to Brazilian
-Sign Language with Speech-to-Text Integration
-through Natural Language Processing)
+- Artigos IEEE sobre tradução Português → Libras com NLP: [Enhancing Education for Deaf People: A Systematic Review of NLP Strategies for Automatic Translation From Portuguese to Brazilian Sign Language](https://ieeexplore.ieee.org/document/10892982) ·
+[Improving Translation from Portuguese to Brazilian Sign Language with Speech-to-Text Integration through Natural Language Processing](https://ieeexplore.ieee.org/document/10892852/)
 
 ### 📫 Contato
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://jordandata.com.br)
