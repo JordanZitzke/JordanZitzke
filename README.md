@@ -17,9 +17,11 @@ Trabalho com redes neurais e processamento de linguagem natural.
 - Estagiário no **INFOEDUC** (C3 | FURG), desenvolvendo modelos de NLP voltados à inclusão da comunidade surda
 - ~10 anos de suporte técnico autônomo (hardware, redes, sistemas)
 
-### 📄 Publicações que Explicam o Modelo de Libras
-- Artigos IEEE sobre tradução Português → Libras com NLP: [Enhancing Education for Deaf People: A Systematic Review of NLP Strategies for Automatic Translation From Portuguese to Brazilian Sign Language](https://ieeexplore.ieee.org/document/10892982) ·
-[Improving Translation from Portuguese to Brazilian Sign Language with Speech-to-Text Integration through Natural Language Processing](https://ieeexplore.ieee.org/document/10892852/)
+### 📄 Publicações sobre o modelo de Libras
+Artigos publicados no IEEE sobre tradução Português → Libras com NLP:
+
+- [Enhancing Education for Deaf People: A Systematic Review of NLP Strategies for Automatic Translation From Portuguese to Brazilian Sign Language](https://ieeexplore.ieee.org/document/10892982)
+- [Improving Translation from Portuguese to Brazilian Sign Language with Speech-to-Text Integration through Natural Language Processing](https://ieeexplore.ieee.org/document/10892852/)
 
 ### 📫 Contato
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://jordandata.com.br)
